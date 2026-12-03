@@ -1,0 +1,39 @@
+{
+  "single": {
+    "dark_0_12": {
+      "mse_improvement_pct": 7.106460020049454,
+      "pure_win_brier": 0.23989936423463445,
+      "rows": 6868,
+      "sigmoid_mse": 0.015547876521106656,
+      "std_ratio_cp": 0.17460201539718362,
+      "std_ratio_probability": 0.6802241148327213,
+      "wdl_brier": 0.2083059743480195
+    },
+    "dark_13_30": {
+      "mse_improvement_pct": 9.441917287035217,
+      "pure_win_brier": 0.2365493399282861,
+      "rows": 10555,
+      "sigmoid_mse": 0.0016655587416520702,
+      "std_ratio_cp": 0.7216918589895245,
+      "std_ratio_probability": 0.9274781041160103,
+      "wdl_brier": 0.2268866791134035
+    },
+    "full": {
+      "mse_improvement_pct": 7.4438852577444425,
+      "pure_win_brier": 0.23786989132219077,
+      "rows": 17423,
+      "sigmoid_mse": 0.007137851602198136,
+      "std_ratio_cp": 0.24489492241418578,
+      "std_ratio_probability": 0.7823510615552814,
+      "wdl_brier": 0.21956232163600828
+    }
+  },
+  "parameters": 86785,
+  "selection": {
+    "delta_normal_vs_mirror_max_abs_cp": 0.0001678466796875,
+    "epoch": 5.5,
+    "mse": 0.007137851602198136,
+    "single_vs_tta_max_abs_cp": 8.392333984375e-05
+  },
+  "checkpoint_sha256": "ca6d8dea752d5e25c8f23c4305178fcfe198bc40f67e7d1dd9308fa1b014f73b"
+}

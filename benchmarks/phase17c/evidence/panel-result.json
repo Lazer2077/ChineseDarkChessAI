@@ -1,0 +1,314 @@
+{
+  "arms": {
+    "A256_sym-only": {
+      "black": {
+        "D": 5,
+        "L": 66,
+        "W": 57,
+        "pure_win": 0.4453125,
+        "score": 0.46484375
+      },
+      "overall": {
+        "D": 8,
+        "L": 130,
+        "W": 118,
+        "pure_win": 0.4609375,
+        "score": 0.4765625
+      },
+      "red": {
+        "D": 3,
+        "L": 64,
+        "W": 61,
+        "pure_win": 0.4765625,
+        "score": 0.48828125
+      }
+    },
+    "Stock-A": {
+      "black": {
+        "D": 4,
+        "L": 69,
+        "W": 55,
+        "pure_win": 0.4296875,
+        "score": 0.4453125
+      },
+      "overall": {
+        "D": 8,
+        "L": 124,
+        "W": 124,
+        "pure_win": 0.484375,
+        "score": 0.5
+      },
+      "red": {
+        "D": 4,
+        "L": 55,
+        "W": 69,
+        "pure_win": 0.5390625,
+        "score": 0.5546875
+      }
+    },
+    "SymResNet-2x24": {
+      "black": {
+        "D": 4,
+        "L": 70,
+        "W": 54,
+        "pure_win": 0.421875,
+        "score": 0.4375
+      },
+      "overall": {
+        "D": 9,
+        "L": 131,
+        "W": 116,
+        "pure_win": 0.453125,
+        "score": 0.470703125
+      },
+      "red": {
+        "D": 5,
+        "L": 61,
+        "W": 62,
+        "pure_win": 0.484375,
+        "score": 0.50390625
+      }
+    },
+    "SymResNet-4x32": {
+      "black": {
+        "D": 5,
+        "L": 66,
+        "W": 57,
+        "pure_win": 0.4453125,
+        "score": 0.46484375
+      },
+      "overall": {
+        "D": 12,
+        "L": 125,
+        "W": 119,
+        "pure_win": 0.46484375,
+        "score": 0.48828125
+      },
+      "red": {
+        "D": 7,
+        "L": 59,
+        "W": 62,
+        "pure_win": 0.484375,
+        "score": 0.51171875
+      }
+    }
+  },
+  "audit": "24bdd5f81c2f621d12a4c6a252cd28c09ebd594d1208bdf55588496994a60f46",
+  "bootstrap_seed": 2026121703,
+  "cost_gate": {
+    "A256_sym-only": true,
+    "SymResNet-2x24": true,
+    "SymResNet-4x32": true
+  },
+  "cpu": {
+    "A256_sym-only/Stock-A": {
+      "changed": 254,
+      "decision": 1.1088992789111922,
+      "game": 1.0681501298698879,
+      "prefix": 1.0786683485318218,
+      "prefix_cpu_ns": [
+        158997766172,
+        171505857857
+      ],
+      "shared_roots": 1142
+    },
+    "SymResNet-2x24/A256_sym-only": {
+      "changed": 241,
+      "decision": 1.0572329940064478,
+      "game": 1.0661268644441424,
+      "prefix": 1.0320847927156511,
+      "prefix_cpu_ns": [
+        594631042877,
+        613709656630
+      ],
+      "shared_roots": 3545
+    },
+    "SymResNet-2x24/Stock-A": {
+      "changed": 254,
+      "decision": 1.1723649046948708,
+      "game": 1.1387835487137872,
+      "prefix": 1.0867134642269436,
+      "prefix_cpu_ns": [
+        152180596977,
+        165376703729
+      ],
+      "shared_roots": 1107
+    },
+    "SymResNet-4x32/A256_sym-only": {
+      "changed": 238,
+      "decision": 1.0452777403541604,
+      "game": 1.0899599640198914,
+      "prefix": 1.0249990326321878,
+      "prefix_cpu_ns": [
+        633815330862,
+        649660101001
+      ],
+      "shared_roots": 3733
+    },
+    "SymResNet-4x32/Stock-A": {
+      "changed": 253,
+      "decision": 1.159107732540649,
+      "game": 1.164240877120825,
+      "prefix": 1.0858761089243403,
+      "prefix_cpu_ns": [
+        154023573840,
+        167250519044
+      ],
+      "shared_roots": 1118
+    },
+    "SymResNet-4x32/SymResNet-2x24": {
+      "changed": 238,
+      "decision": 0.9886919404520453,
+      "game": 1.0223548438470078,
+      "prefix": 0.9925955624929497,
+      "prefix_cpu_ns": [
+        628382112155,
+        623729296075
+      ],
+      "shared_roots": 3627
+    }
+  },
+  "instruction": "d7dc70ca3a1a709af5abf2fd65bacd022944a3c00538442d9bc5ecd8a78e1f17",
+  "paired_bootstrap": {
+    "A256_sym-only/Stock-A": {
+      "pure_win": {
+        "ci95": [
+          -0.08203125,
+          0.03515625
+        ],
+        "delta": -0.0234375
+      },
+      "score": {
+        "ci95": [
+          -0.07622070312499996,
+          0.029296875
+        ],
+        "delta": -0.0234375
+      }
+    },
+    "SymResNet-2x24/A256_sym-only": {
+      "pure_win": {
+        "ci95": [
+          -0.06640625,
+          0.05078125
+        ],
+        "delta": -0.0078125
+      },
+      "score": {
+        "ci95": [
+          -0.0625,
+          0.048828125
+        ],
+        "delta": -0.005859375
+      }
+    },
+    "SymResNet-2x24/Stock-A": {
+      "pure_win": {
+        "ci95": [
+          -0.0859375,
+          0.0234375
+        ],
+        "delta": -0.03125
+      },
+      "score": {
+        "ci95": [
+          -0.07817382812499996,
+          0.01953125
+        ],
+        "delta": -0.029296875
+      }
+    },
+    "SymResNet-4x32/A256_sym-only": {
+      "pure_win": {
+        "ci95": [
+          -0.0546875,
+          0.0625
+        ],
+        "delta": 0.00390625
+      },
+      "score": {
+        "ci95": [
+          -0.044921875,
+          0.068359375
+        ],
+        "delta": 0.01171875
+      }
+    },
+    "SymResNet-4x32/Stock-A": {
+      "pure_win": {
+        "ci95": [
+          -0.07421875,
+          0.03515625
+        ],
+        "delta": -0.01953125
+      },
+      "score": {
+        "ci95": [
+          -0.064453125,
+          0.0390625
+        ],
+        "delta": -0.01171875
+      }
+    }
+  },
+  "plan": "fed3110aaf7f58b2da396a34e091bd9e6336d88cb00ccf27019553fc67923e6d",
+  "resamples": 10000,
+  "telemetry": {
+    "A256_sym-only": {
+      "cache_hit_rate_averaged_over_all_decisions": 0.0,
+      "calls": 0,
+      "calls_per_decision": 0.0,
+      "capped": 0,
+      "cpu": 1890283051007,
+      "decisions": 10223,
+      "decisions_with_lookups": 0,
+      "hit_rate_sum": 0,
+      "hits": 0,
+      "mean_move_cache_hit_rate": 0,
+      "wall_ns": 1942595255453,
+      "weighted_cache_hit_rate": 0
+    },
+    "Stock-A": {
+      "cache_hit_rate_averaged_over_all_decisions": 0.0,
+      "calls": 0,
+      "calls_per_decision": 0.0,
+      "capped": 0,
+      "cpu": 1769679184739,
+      "decisions": 10613,
+      "decisions_with_lookups": 0,
+      "hit_rate_sum": 0,
+      "hits": 0,
+      "mean_move_cache_hit_rate": 0,
+      "wall_ns": 1819955485372,
+      "weighted_cache_hit_rate": 0
+    },
+    "SymResNet-2x24": {
+      "cache_hit_rate_averaged_over_all_decisions": 0.15642745053954812,
+      "calls": 372218,
+      "calls_per_decision": 36.106120865263364,
+      "capped": 32727525,
+      "cpu": 2015281542082,
+      "decisions": 10309,
+      "decisions_with_lookups": 8490,
+      "hit_rate_sum": 1612.6105876122015,
+      "hits": 3329300,
+      "mean_move_cache_hit_rate": 0.1899423542534984,
+      "wall_ns": 2069073514002,
+      "weighted_cache_hit_rate": 0.09139136594941569
+    },
+    "SymResNet-4x32": {
+      "cache_hit_rate_averaged_over_all_decisions": 0.08521283478029444,
+      "calls": 100070,
+      "calls_per_decision": 9.387429643527204,
+      "capped": 38304558,
+      "cpu": 2060332846263,
+      "decisions": 10660,
+      "decisions_with_lookups": 8832,
+      "hit_rate_sum": 908.3688187579388,
+      "hits": 1286526,
+      "mean_move_cache_hit_rate": 0.10284973038473039,
+      "wall_ns": 2116740703671,
+      "weighted_cache_hit_rate": 0.03241341886910116
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "arms": [
+    "Stock-A",
+    "SymResNet-4x32"
+  ],
+  "cap": 12,
+  "depth": 2,
+  "games": 384,
+  "nodes": 96000,
+  "opponents": {
+    "AB-v0.2d": [
+      "build/abj-v02d/source/src/AB-JChess",
+      "external/AB-JChess-v0.2d-net/abjchess-20261010.nnue",
+      false
+    ],
+    "Pika-wasm-native": [
+      "external/pikafish-jieqi-wasm/src/PikaJieQi",
+      null,
+      true
+    ],
+    "jqe-it014": [
+      "external/devinokeefe-jieqi/engine/build/jqe",
+      "external/devinokeefe-jieqi/engine/nets/it014.jqn",
+      true
+    ]
+  },
+  "profiles": {
+    "AB-v0.2d": [
+      "116e9197414c63d85707a588feaea0d14c058aa5c45cbc650266030082d14ed7",
+      "05c13ac64f5b8ede77cfdc408d399d1f235564ba0999e2c768bebaeedb1db761"
+    ],
+    "Pika-wasm-native": [
+      "97ff874660c9f07b74e3757e70229db8852c05b612230e597e49452afc0edc97",
+      null
+    ],
+    "jqe-it014": [
+      "97a2c2164d88e7d7019c26c15e8a107dce04cb1b15c016c6e7ad4a5f2dc58921",
+      "f90bd44e8ee244405eb08eb4f784e3f156900f0691f651b5124d50032f8ba160"
+    ]
+  },
+  "seeds": [
+    3303176384,
+    2446861551,
+    884457305,
+    244537531,
+    763291096,
+    1253392212,
+    2407199026,
+    1858325116,
+    2832432053,
+    2711303246,
+    2378888157,
+    2642533466,
+    2193999526,
+    556541739,
+    1798886365,
+    115388062,
+    1801829922,
+    1185211073,
+    1516456092,
+    2698935398,
+    1044939854,
+    1566204855,
+    3815019844,
+    3944059223,
+    1193638229,
+    1366372708,
+    1992699044,
+    1827999483,
+    3407590794,
+    2347026024,
+    1487557698,
+    1806303270
+  ],
+  "referee": {
+    "commit": "331a6e612a038c4a04cf980f7b9482910fd50078",
+    "library_sha256": "4c3ff591f0ecfe4cf959ad5999fea594ff90f8cba0dfaeca308d0576881a6c2e"
+  },
+  "provenance": {
+    "jqe-it014": "devinokeefe/jieqi@331a6e612a038c4a04cf980f7b9482910fd50078",
+    "AB-v0.2d": "lxsgx23/AB-JChess@fe35d87c7553fd23e8aab3a1dde7e712f286b416",
+    "Pika-wasm-native": "brianhliou/pikafish-jieqi-wasm@bcc83f88ee18760e60903d1a3aaa61ef6f70f2c9"
+  }
+}
